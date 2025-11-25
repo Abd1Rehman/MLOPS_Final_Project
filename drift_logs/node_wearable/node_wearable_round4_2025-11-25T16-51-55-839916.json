@@ -1,0 +1,228 @@
+{
+  "timestamp": "2025-11-25T16:51:55.839916",
+  "node": "node_wearable",
+  "round": 4,
+  "features": {
+    "CO(GT)": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "PT08.S1(CO)": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "NMHC(GT)": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "C6H6(GT)": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "PT08.S2(NMHC)": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "NOx(GT)": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "PT08.S3(NOx)": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "NO2(GT)": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "PT08.S4(NO2)": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "PT08.S5(O3)": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "T": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "RH": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "AH": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "Data.Temperature.Avg Temp": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "Data.Temperature.Max Temp": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "Data.Temperature.Min Temp": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "Data.Wind.Speed": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "Data.Precipitation": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "steps": {
+      "baseline_mean": 15005.767061,
+      "current_mean": 10504.036942699995,
+      "baseline_std": 8659.19534059612,
+      "current_std": 6061.436738410284,
+      "drift_score": 0.2999999999998004,
+      "drifted": true
+    },
+    "calories_burned": {
+      "baseline_mean": 2750.0081479199994,
+      "current_mean": 2062.50611094,
+      "baseline_std": 721.4739500186342,
+      "current_std": 541.1054625064758,
+      "drift_score": 0.2499999999990908,
+      "drifted": true
+    },
+    "distance_km": {
+      "baseline_mean": 9.994464500000008,
+      "current_mean": 6.996125149999997,
+      "baseline_std": 5.77429797035472,
+      "current_std": 4.042008572248303,
+      "drift_score": 0.29999999969983476,
+      "drifted": true
+    },
+    "active_minutes": {
+      "baseline_mean": 719.418241,
+      "current_mean": 467.6218566499999,
+      "baseline_std": 415.89477141970025,
+      "current_std": 270.33160141630515,
+      "drift_score": 0.34999999999513504,
+      "drifted": true
+    },
+    "sleep_hours": {
+      "baseline_mean": 6.0002281,
+      "current_mean": 6.0002281,
+      "baseline_std": 3.4639766116969977,
+      "current_std": 3.4639766016969977,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "heart_rate_avg": {
+      "baseline_mean": 119.458316,
+      "current_mean": 113.48540019999994,
+      "baseline_std": 34.65403358974634,
+      "current_std": 32.921331900759036,
+      "drift_score": 0.049999999995814885,
+      "drifted": false
+    }
+  },
+  "drifted_features": [
+    {
+      "feature": "steps",
+      "drift_score": 0.2999999999998004,
+      "baseline_mean": 15005.767061,
+      "current_mean": 10504.036942699995
+    },
+    {
+      "feature": "calories_burned",
+      "drift_score": 0.2499999999990908,
+      "baseline_mean": 2750.0081479199994,
+      "current_mean": 2062.50611094
+    },
+    {
+      "feature": "distance_km",
+      "drift_score": 0.29999999969983476,
+      "baseline_mean": 9.994464500000008,
+      "current_mean": 6.996125149999997
+    },
+    {
+      "feature": "active_minutes",
+      "drift_score": 0.34999999999513504,
+      "baseline_mean": 719.418241,
+      "current_mean": 467.6218566499999
+    }
+  ],
+  "max_drift": 0.34999999999513504,
+  "avg_drift": 0.05208333332040316,
+  "drift_detected": true
+}

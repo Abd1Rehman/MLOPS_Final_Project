@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Abdul%20Rehman/Desktop/mlops_health_project/mlruns/970406477912836752/feea9555cd674133b011ccdd4cafd85a/artifacts
+end_time: 1763830770368
+entry_point_name: ''
+experiment_id: '970406477912836752'
+lifecycle_stage: active
+run_id: feea9555cd674133b011ccdd4cafd85a
+run_name: FL_Training_20251122_214631
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763829992187
+status: 3
+tags: []
+user_id: Abdul Rehman

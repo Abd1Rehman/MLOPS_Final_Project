@@ -1,0 +1,216 @@
+{
+  "timestamp": "2025-11-25T16:44:00.045806",
+  "node": "node_weather",
+  "round": 2,
+  "features": {
+    "CO(GT)": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "PT08.S1(CO)": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "NMHC(GT)": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "C6H6(GT)": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "PT08.S2(NMHC)": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "NOx(GT)": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "PT08.S3(NOx)": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "NO2(GT)": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "PT08.S4(NO2)": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "PT08.S5(O3)": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "T": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "RH": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "AH": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "Data.Temperature.Avg Temp": {
+      "baseline_mean": 56.12057839055842,
+      "current_mean": 61.12057839055842,
+      "baseline_std": 18.69358583829373,
+      "current_std": 18.693585828293728,
+      "drift_score": 0.08909387861815495,
+      "drifted": false
+    },
+    "Data.Temperature.Max Temp": {
+      "baseline_mean": 66.07486699157474,
+      "current_mean": 73.07486699157474,
+      "baseline_std": 19.680251673097164,
+      "current_std": 19.680251663097163,
+      "drift_score": 0.10594043268877366,
+      "drifted": false
+    },
+    "Data.Temperature.Min Temp": {
+      "baseline_mean": 45.66826257922314,
+      "current_mean": 48.66826257922314,
+      "baseline_std": 18.47488883106467,
+      "current_std": 18.47488882106467,
+      "drift_score": 0.06569113493509482,
+      "drifted": false
+    },
+    "Data.Wind.Speed": {
+      "baseline_mean": 6.270014808182955,
+      "current_mean": 7.524017769819546,
+      "baseline_std": 3.1308826971861117,
+      "current_std": 3.757059224623334,
+      "drift_score": 0.19999999968102145,
+      "drifted": true
+    },
+    "Data.Precipitation": {
+      "baseline_mean": 0.5456145129163094,
+      "current_mean": 0.3273687077497856,
+      "baseline_std": 0.7998506395616388,
+      "current_std": 0.47991037773698336,
+      "drift_score": 0.3999999926688168,
+      "drifted": true
+    },
+    "steps": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "calories_burned": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "distance_km": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "active_minutes": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "sleep_hours": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "heart_rate_avg": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    }
+  },
+  "drifted_features": [
+    {
+      "feature": "Data.Wind.Speed",
+      "drift_score": 0.19999999968102145,
+      "baseline_mean": 6.270014808182955,
+      "current_mean": 7.524017769819546
+    },
+    {
+      "feature": "Data.Precipitation",
+      "drift_score": 0.3999999926688168,
+      "baseline_mean": 0.5456145129163094,
+      "current_mean": 0.3273687077497856
+    }
+  ],
+  "max_drift": 0.3999999926688168,
+  "avg_drift": 0.03586355994132757,
+  "drift_detected": true
+}

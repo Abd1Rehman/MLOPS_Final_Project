@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/Abdul%20Rehman/Desktop/mlops_health_project/mlruns/970406477912836752/models/m-a6e9832c51914097a636c7cd61200191/artifacts
+creation_timestamp: 1763920495328
+experiment_id: '970406477912836752'
+last_updated_timestamp: 1763920502895
+model_id: m-a6e9832c51914097a636c7cd61200191
+model_type: null
+name: model_round_4
+source_run_id: 914ec2a517db4fae867d8144f8715794
+status: 2
+status_message: null

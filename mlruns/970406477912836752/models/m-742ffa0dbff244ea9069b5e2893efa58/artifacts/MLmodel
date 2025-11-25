@@ -1,0 +1,20 @@
+artifact_path: file:///C:/Users/Abdul%20Rehman/Desktop/mlops_health_project/mlruns/970406477912836752/models/m-742ffa0dbff244ea9069b5e2893efa58/artifacts
+flavors:
+  keras:
+    data: data
+    keras_backend: tensorflow
+    keras_version: 3.12.0
+    save_exported_model: false
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.keras
+    python_version: 3.10.19
+mlflow_version: 3.6.0
+model_id: m-742ffa0dbff244ea9069b5e2893efa58
+model_size_bytes: 40376
+model_uuid: m-742ffa0dbff244ea9069b5e2893efa58
+prompts: null
+run_id: feea9555cd674133b011ccdd4cafd85a
+utc_time_created: '2025-11-22 16:58:14.200810'

@@ -1,0 +1,137 @@
+version: '3.8'
+
+services:
+  # Federated Server
+  federated-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: fl-server
+    ports:
+      - "8081:8081"
+    volumes:
+      - ./models:/app/models
+      - ./drift_logs:/app/drift_logs
+      - ./mlruns:/app/mlruns
+      - ./data:/app/data
+      - ./data_drifted:/app/data_drifted
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: python mlops/server_with_mlflow.py
+    networks:
+      - fl-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import socket; s=socket.socket(); s.connect(('localhost',8081)); s.close()"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Client 1 - Air Quality
+  client-air:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: fl-client-air
+    depends_on:
+      federated-server:
+        condition: service_healthy
+    volumes:
+      - ./data:/app/data
+      - ./data_drifted:/app/data_drifted
+      - ./drift_logs:/app/drift_logs
+    environment:
+      - PYTHONUNBUFFERED=1
+      - SERVER_ADDRESS=fl-server:8081
+    command: sh -c "sleep 15 && python -m src.federated_client node_air_quality"
+    networks:
+      - fl-network
+    restart: on-failure
+
+  # Client 2 - Weather
+  client-weather:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: fl-client-weather
+    depends_on:
+      federated-server:
+        condition: service_healthy
+    volumes:
+      - ./data:/app/data
+      - ./data_drifted:/app/data_drifted
+      - ./drift_logs:/app/drift_logs
+    environment:
+      - PYTHONUNBUFFERED=1
+      - SERVER_ADDRESS=fl-server:8081
+    command: sh -c "sleep 15 && python -m src.federated_client node_weather"
+    networks:
+      - fl-network
+    restart: on-failure
+
+  # Client 3 - Wearable
+  client-wearable:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: fl-client-wearable
+    depends_on:
+      federated-server:
+        condition: service_healthy
+    volumes:
+      - ./data:/app/data
+      - ./data_drifted:/app/data_drifted
+      - ./drift_logs:/app/drift_logs
+    environment:
+      - PYTHONUNBUFFERED=1
+      - SERVER_ADDRESS=fl-server:8081
+    command: sh -c "sleep 15 && python -m src.federated_client node_wearable"
+    networks:
+      - fl-network
+    restart: on-failure
+
+  # MLflow UI
+  mlflow-ui:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: mlflow-ui
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./mlruns:/app/mlruns
+    command: python -m mlflow ui --host 0.0.0.0 --port 5000
+    networks:
+      - fl-network
+    restart: unless-stopped
+
+  # ==========================================
+  # NEW: Streamlit Dashboard
+  # ==========================================
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: health-dashboard
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./dashboard:/app/dashboard
+      - ./models:/app/models
+      - ./drift_logs:/app/drift_logs
+      - ./mlruns:/app/mlruns
+      - ./data:/app/data
+      - ./src:/app/src
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: streamlit run dashboard/health_dashboard.py --server.port=8501 --server.address=0.0.0.0
+    networks:
+      - fl-network
+    restart: unless-stopped
+    depends_on:
+      - federated-server
+      - mlflow-ui
+
+networks:
+  fl-network:
+    driver: bridge

@@ -1,0 +1,26 @@
+# Stop containers
+docker-compose down
+
+# Quick rebuild (FAST!)
+docker-compose build
+
+# Start
+docker-compose up -d
+
+# Watch logs
+docker-compose logs -f
+```
+
+**Build will be FAST** (1-2 minutes) because only code changed, not pip packages!
+
+---
+
+## ✅ SUCCESS SIGNS:
+
+**You'll see:**
+```
+fl-server | INFO: [ROUND 1]
+fl-server | INFO: configure_fit: strategy sampled 3 clients
+fl-client-air | 🔄 ROUND 1 - LOCAL TRAINING
+fl-client-weather | 🔄 ROUND 1 - LOCAL TRAINING
+fl-client-wearable | 🔄 ROUND 1 - LOCAL TRAINING

@@ -1,0 +1,246 @@
+{
+  "timestamp": "2025-11-25T16:50:45.880472",
+  "node": "node_air_quality",
+  "round": 4,
+  "features": {
+    "CO(GT)": {
+      "baseline_mean": -34.207523778989,
+      "current_mean": -44.469780912685685,
+      "baseline_std": 77.6571703568316,
+      "current_std": 100.9543214508811,
+      "drift_score": 0.2999999999122996,
+      "drifted": true
+    },
+    "PT08.S1(CO)": {
+      "baseline_mean": 1059.0166842635476,
+      "current_mean": 1376.721689542612,
+      "baseline_std": 293.19090260249516,
+      "current_std": 381.1481733702437,
+      "drift_score": 0.2999999999971673,
+      "drifted": true
+    },
+    "NMHC(GT)": {
+      "baseline_mean": -165.41457303172035,
+      "current_mean": -165.41457303172035,
+      "baseline_std": 108.71588632178124,
+      "current_std": 108.71588631178125,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "C6H6(GT)": {
+      "baseline_mean": 4.905801633474975,
+      "current_mean": 6.132252041843716,
+      "baseline_std": 26.68024210001779,
+      "current_std": 33.35030261252224,
+      "drift_score": 0.2499999994903988,
+      "drifted": true
+    },
+    "PT08.S2(NMHC)": {
+      "baseline_mean": 897.0481712608926,
+      "current_mean": 897.0481712608926,
+      "baseline_std": 333.7903836016946,
+      "current_std": 333.7903835916946,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "NOx(GT)": {
+      "baseline_mean": 166.85175454280198,
+      "current_mean": 233.59245635992278,
+      "baseline_std": 251.25147955489533,
+      "current_std": 351.7520713628535,
+      "drift_score": 0.3999999999760266,
+      "drifted": true
+    },
+    "PT08.S3(NOx)": {
+      "baseline_mean": 794.7850702029688,
+      "current_mean": 1072.959844774008,
+      "baseline_std": 313.9726233065005,
+      "current_std": 423.8630414502757,
+      "drift_score": 0.3499999999955964,
+      "drifted": true
+    },
+    "NO2(GT)": {
+      "baseline_mean": 58.13589825798867,
+      "current_mean": 78.48346264828471,
+      "baseline_std": 126.93142819747352,
+      "current_std": 171.3574280530893,
+      "drift_score": 0.34999999993979636,
+      "drifted": true
+    },
+    "PT08.S4(NO2)": {
+      "baseline_mean": 1398.7867696341834,
+      "current_mean": 1818.4228005244383,
+      "baseline_std": 442.7111132049675,
+      "current_std": 575.5244471534578,
+      "drift_score": 0.2999999999978552,
+      "drifted": true
+    },
+    "PT08.S5(O3)": {
+      "baseline_mean": 974.7642059017043,
+      "current_mean": 974.7642059017043,
+      "baseline_std": 456.33336939386095,
+      "current_std": 456.33336938386094,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "T": {
+      "baseline_mean": 12.91231191024555,
+      "current_mean": 12.91231191024555,
+      "baseline_std": 28.149063662438042,
+      "current_std": 28.14906365243804,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "RH": {
+      "baseline_mean": 42.84112148871253,
+      "current_mean": 42.84112148871253,
+      "baseline_std": 35.940050985969044,
+      "current_std": 35.940050975969044,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "AH": {
+      "baseline_mean": -3.8557662313911214,
+      "current_mean": -3.8557662313911214,
+      "baseline_std": 24.198027297959385,
+      "current_std": 24.198027287959384,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "Data.Temperature.Avg Temp": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "Data.Temperature.Max Temp": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "Data.Temperature.Min Temp": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "Data.Wind.Speed": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "Data.Precipitation": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "steps": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "calories_burned": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "distance_km": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "active_minutes": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "sleep_hours": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    },
+    "heart_rate_avg": {
+      "baseline_mean": 0.0,
+      "current_mean": 0.0,
+      "baseline_std": 1e-08,
+      "current_std": 0.0,
+      "drift_score": 0.0,
+      "drifted": false
+    }
+  },
+  "drifted_features": [
+    {
+      "feature": "CO(GT)",
+      "drift_score": 0.2999999999122996,
+      "baseline_mean": -34.207523778989,
+      "current_mean": -44.469780912685685
+    },
+    {
+      "feature": "PT08.S1(CO)",
+      "drift_score": 0.2999999999971673,
+      "baseline_mean": 1059.0166842635476,
+      "current_mean": 1376.721689542612
+    },
+    {
+      "feature": "C6H6(GT)",
+      "drift_score": 0.2499999994903988,
+      "baseline_mean": 4.905801633474975,
+      "current_mean": 6.132252041843716
+    },
+    {
+      "feature": "NOx(GT)",
+      "drift_score": 0.3999999999760266,
+      "baseline_mean": 166.85175454280198,
+      "current_mean": 233.59245635992278
+    },
+    {
+      "feature": "PT08.S3(NOx)",
+      "drift_score": 0.3499999999955964,
+      "baseline_mean": 794.7850702029688,
+      "current_mean": 1072.959844774008
+    },
+    {
+      "feature": "NO2(GT)",
+      "drift_score": 0.34999999993979636,
+      "baseline_mean": 58.13589825798867,
+      "current_mean": 78.48346264828471
+    },
+    {
+      "feature": "PT08.S4(NO2)",
+      "drift_score": 0.2999999999978552,
+      "baseline_mean": 1398.7867696341834,
+      "current_mean": 1818.4228005244383
+    }
+  ],
+  "max_drift": 0.3999999999760266,
+  "avg_drift": 0.09374999997121418,
+  "drift_detected": true
+}

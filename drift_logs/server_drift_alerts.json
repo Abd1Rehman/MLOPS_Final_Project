@@ -1,0 +1,62 @@
+[
+  {
+    "timestamp": "2025-11-25T16:42:16.151091",
+    "round": 1,
+    "drifted_clients": [
+      "4201149d751245c69021f2d7e86f65cc",
+      "5805053cfba04761b445e3c40f014b5b",
+      "129c4c4b8fb14ba7964550249d3b0c1c"
+    ],
+    "total_clients": 3,
+    "drift_percentage": 1.0,
+    "avg_drift_score": 0.060565631077648306
+  },
+  {
+    "timestamp": "2025-11-25T16:45:24.731436",
+    "round": 2,
+    "drifted_clients": [
+      "4201149d751245c69021f2d7e86f65cc",
+      "5805053cfba04761b445e3c40f014b5b",
+      "129c4c4b8fb14ba7964550249d3b0c1c"
+    ],
+    "total_clients": 3,
+    "drift_percentage": 1.0,
+    "avg_drift_score": 0.060565631077648306
+  },
+  {
+    "timestamp": "2025-11-25T16:48:45.212246",
+    "round": 3,
+    "drifted_clients": [
+      "5805053cfba04761b445e3c40f014b5b",
+      "4201149d751245c69021f2d7e86f65cc",
+      "129c4c4b8fb14ba7964550249d3b0c1c"
+    ],
+    "total_clients": 3,
+    "drift_percentage": 1.0,
+    "avg_drift_score": 0.060565631077648306
+  },
+  {
+    "timestamp": "2025-11-25T16:51:56.516155",
+    "round": 4,
+    "drifted_clients": [
+      "129c4c4b8fb14ba7964550249d3b0c1c",
+      "5805053cfba04761b445e3c40f014b5b",
+      "4201149d751245c69021f2d7e86f65cc"
+    ],
+    "total_clients": 3,
+    "drift_percentage": 1.0,
+    "avg_drift_score": 0.060565631077648306
+  },
+  {
+    "timestamp": "2025-11-25T16:54:58.082225",
+    "round": 5,
+    "drifted_clients": [
+      "129c4c4b8fb14ba7964550249d3b0c1c",
+      "5805053cfba04761b445e3c40f014b5b",
+      "4201149d751245c69021f2d7e86f65cc"
+    ],
+    "total_clients": 3,
+    "drift_percentage": 1.0,
+    "avg_drift_score": 0.060565631077648306
+  }
+]
